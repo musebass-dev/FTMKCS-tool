@@ -1,0 +1,6 @@
+{
+  "name": "富蘭克林華美行銷推廣工作站",
+  "description": "整合全產品同步、3×4客戶切角矩陣、當日市場感知客服Copilot、行銷Prompt工作室與成效雷達的單頁工作站原型。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
